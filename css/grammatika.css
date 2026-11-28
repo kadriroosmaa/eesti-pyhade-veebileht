@@ -1,17 +1,17 @@
 body {
     background-color: rgb(2, 14, 72);
     font-family: Arial,sans-serif;
-    padding: 1.5rem;
+    padding: 1rem;
+    padding-left: 1.5rem;
+    padding-right: 1,5rem;
     width: max(96.2%);
 }
 
 table {
-    width: 100%;
+    width: 96.2%;
     flex-shrink: 0;
     flex-grow: 1;
     border: 5px solid rgb(255, 255, 255);
-    
-    
 }
 
 div {
@@ -24,7 +24,7 @@ div {
 th,
 td {
     text-align: center;
-    padding: 0.05rem;
+    padding-left: 0.05rem;
     background-color: white;
     
 }
@@ -32,10 +32,13 @@ td {
 th {
     background-color: rgb(10, 80, 160);
     color: white;
+    padding: 0.05rem;
 }
 
 th.ilmaB {
     font-weight: normal;
+    padding: 1rem;
+    text-align: center;
 }
 
 
