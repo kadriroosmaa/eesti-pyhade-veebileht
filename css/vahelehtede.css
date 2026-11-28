@@ -102,12 +102,13 @@ font-weight: bold;
     object-fit: cover;
 }
 
-.fotod {
-    max-width: max(100%, 10rem);
-    height: auto;
+img {
+    max-width: 25%;
+    height: 25%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
+
 
 h1 {margin: 1rem;
     padding: 1rem;
