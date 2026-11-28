@@ -43,6 +43,7 @@ audio {
     margin-bottom: 1rem;
 }
 
+
 .sonavara {
     background-color: rgb(250, 250, 248);
     padding: 1rem;
@@ -83,7 +84,7 @@ dd {
 
 .valikvastus {
     background-color: rgb(250, 250, 248);
-    padding: 1rem;
+    padding: 3rem;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
     margin: 1rem;
@@ -94,21 +95,12 @@ dd {
 font-weight: bold;
 }
 
-
-.videod {
-    max-width: max(100%, 10rem);
-    height: auto;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-}
-
 img {
     max-width: 25%;
     height: 25%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
-
 
 h1 {margin: 1rem;
     padding: 1rem;
@@ -117,14 +109,13 @@ h1 {margin: 1rem;
 button {
     margin-left: 1rem;
     border-radius: 0.15rem;
-    border: rgb(2, 14, 72), 1px solid;
+    border: rgb(2, 14, 72) 1px solid;
     background-color: rgb(253, 253, 251);
 }
 
 button:hover { 
 color: rgb(102, 132, 207);
 }
-
 
 select {
     max-width: 6rem;
