@@ -2,32 +2,42 @@ body {
     background-color: rgb(2, 14, 72);
     font-family: Arial,sans-serif;
     padding: 1.5rem;
-    padding-top: 1rem;
     width: max(96.2%);
 }
 
 table {
     width: 100%;
-    border-collapse: collapse;
-    background-color: rgb(250, 250, 248);
     flex-shrink: 0;
+    flex-grow: 1;
+    border: 5px solid rgb(255, 255, 255);
+    
+    
 }
+
+div {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
 
 th,
 td {
-    border: 1px solid rgb(2, 14, 72);
     text-align: center;
     padding: 0.05rem;
+    background-color: white;
+    
 }
 
 th {
-    background-color: rgb(149, 184, 224);
+    background-color: rgb(10, 80, 160);
     color: white;
 }
 
 th.ilmaB {
     font-weight: normal;
 }
+
 
 .yhine-rida {
     text-align: left;
