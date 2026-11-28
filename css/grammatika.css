@@ -2,16 +2,14 @@ body {
     background-color: rgb(2, 14, 72);
     font-family: Arial,sans-serif;
     padding: 1rem;
-    padding-left: 1.2rem;
-    padding-right: 1.2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
     margin-bottom: 1.25rem;
     margin: 1rem;
-    width: max(96.2%);
 }
 
 
 table {
-    width: 100%;
     flex-shrink: 0;
     flex-grow: 1;
     border: 5px solid rgb(255, 255, 255);
