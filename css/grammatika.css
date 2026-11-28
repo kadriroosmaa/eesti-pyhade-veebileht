@@ -3,12 +3,12 @@ body {
     font-family: Arial,sans-serif;
     padding: 1rem;
     padding-left: 1.5rem;
-    padding-right: 1,5rem;
+    padding-right: 1.5rem;
     width: max(96.2%);
 }
 
 table {
-    width: 96.2%;
+    width: 100%;
     flex-shrink: 0;
     flex-grow: 1;
     border: 5px solid rgb(255, 255, 255);
