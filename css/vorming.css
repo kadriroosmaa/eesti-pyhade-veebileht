@@ -1,11 +1,12 @@
 body {
     background-color: rgb(2, 14, 72);
     font-family: Arial, sans-serif;
-    padding: 2rem;
+    padding: 1rem;
     padding-top: 1rem;
     position: sticky;
     align-self: flex-start;
     float:right;
+    margin: 1rem;
 }
 
 h1 {
@@ -15,17 +16,14 @@ h1 {
     padding-top: 1.1rem;
     color: rgb(2, 14, 72);
     border-radius: 0.625rem;
-    margin: 1rem;
     margin-bottom: 1.25rem;
-    width: max(96.2%);
-    flex-grow: 1;
-    flex-shrink: 0;
 }
 
 p {
     color: rgb(2, 14, 72);
     text-align: justify;
-    font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;ˇ
+    ;
 }
 
 h2 {
