@@ -108,6 +108,7 @@ select {
     padding: 2rem;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
+    line-height: 1.8rem;
 }
 
 .valikvastus {
@@ -115,6 +116,7 @@ select {
     padding: 2rem;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
+    line-height: 1.5rem;
 }
 
 .valikvastus p {
