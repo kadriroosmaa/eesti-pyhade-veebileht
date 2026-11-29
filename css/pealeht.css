@@ -8,15 +8,6 @@ body {
     align-self: flex-start;
 }
 
-h1 {
-    background-color: rgb(250, 250, 248);
-    font-style: italic;
-    text-align: left;
-    padding: 1rem;
-    border-radius: 0.625rem;
-    margin-bottom: 1.25rem;
-}
-
 p {
     text-align: left;
 }
