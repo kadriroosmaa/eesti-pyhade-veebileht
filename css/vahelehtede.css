@@ -23,12 +23,6 @@ dd {
     border-left: 0.0625rem;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-    margin: 1rem auto;
-}
-
 audio {
     width: max(90%, 10rem);
     margin: 1rem 1rem 0.9375rem 1rem;
@@ -137,4 +131,17 @@ select {
 
 .valikvastus p {
 font-weight: bold;
+}
+
+.pildid {
+    display:flex;
+    gap: 2rem;
+    align-items:center;
+    margin-right: 1rem;
+}
+
+.pildid img {
+    max-width: 20rem;
+    width: 30%;
+    height: auto;
 }
