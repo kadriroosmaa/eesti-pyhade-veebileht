@@ -1,9 +1,6 @@
 body {
-    background-color: rgb(2, 14, 72);
     font-family: Arial,sans-serif;
     padding: 1rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
     margin-bottom: 1.25rem;
     margin: 1rem;
 }
@@ -49,9 +46,4 @@ th.ilmaB {
     text-align:left;
     padding-left: 0.5rem;
     background-color: rgb(252, 240, 232);
-}
-
-h1 {
-    margin: 1rem;
-    padding: 1rem;
 }
