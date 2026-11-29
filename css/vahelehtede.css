@@ -26,7 +26,8 @@ dd {
 audio {
     width: max(90%, 10rem);
     margin: 1rem 1rem 0.9375rem 1rem;
-    border-radius: 0.625rem;
+    border: 0.0625rem solid rgb(2, 14, 72);
+    border-radius: 2rem;
 }
 
 button {
@@ -130,18 +131,18 @@ select {
 }
 
 .valikvastus p {
-    font-weight: bold;
+font-weight: bold;
 }
 
 .pildid {
-    display: flex;
+    display:flex;
     gap: 2rem;
-    align-items: center;
+    align-items:center;
     margin-right: 1rem;
 }
 
-img {
-    height: 12rem;
-    width: auto;
-    max-width: 100%;
+.pildid img {
+    max-width: 20rem;
+    width: 30%;
+    height: auto;
 }
