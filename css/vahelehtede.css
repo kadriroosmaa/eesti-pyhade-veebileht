@@ -130,18 +130,18 @@ select {
 }
 
 .valikvastus p {
-font-weight: bold;
+    font-weight: bold;
 }
 
 .pildid {
-    display:flex;
+    display: flex;
     gap: 2rem;
-    align-items:center;
+    align-items: center;
     margin-right: 1rem;
 }
 
-.pildid img {
-    max-width: 20rem;
-    width: 30%;
-    height: auto;
+img {
+    height: 12rem;
+    width: auto;
+    max-width: 100%;
 }
