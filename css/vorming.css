@@ -58,7 +58,7 @@ nav {
     font-weight: bold;
 }
 
- a {
+a {
     display: flex;
     align-items: flex-start;
     justify-content: flex-start;
@@ -71,11 +71,10 @@ nav {
     text-decoration: none;
     flex-direction: column;
     font-family: Arial, sans-serif;
-    font-weight: bold;
-    
+    font-weight: bold;   
 }
 
- nav a {
+nav a {
      display: block;
      align-items: flex-start;
      justify-content: flex-start;
@@ -83,9 +82,9 @@ nav {
      padding: 1rem;
      color: rgb(2, 14, 72);
      text-decoration: none;
-     flex-direction: column;  
- }
-
+     flex-direction: column;
+    }
+    
 nav a:hover {
     color: rgb(56, 45, 212);
     text-decoration: underline;
