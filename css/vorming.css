@@ -97,6 +97,10 @@ flex-grow: 1;
 flex-shrink: 0;
 }
 
+main img {
+    margin-left: 72%;
+}
+
 .aktiivne {
     color: rgb(10, 80, 160); 
 }
