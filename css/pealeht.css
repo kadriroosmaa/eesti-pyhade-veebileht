@@ -4,8 +4,6 @@ body {
     font-family: Arial;
     padding: 2rem;
     padding-top: 1rem;
-    position: sticky;
-    align-self: flex-start;
 }
 
 p {
