@@ -33,16 +33,3 @@ div {
     align-self: flex-start;
 }
 
-.oppeobjekt {
-    background-color: rgb(250, 250, 248);
-    padding: 1rem;
-    border-radius: 0.625rem;
-    margin-bottom: 1.25rem;
-}
-
-.sissejuhatus {
-     background-color: rgb(250, 250, 248);
-     padding: 1rem;
-     border-radius: 0.625rem;
-     margin-bottom: 1.25rem;
-}
