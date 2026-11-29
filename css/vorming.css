@@ -6,6 +6,12 @@ body {
     padding: 1rem;
 }
 
+main {
+    margin-left: 14rem;
+    flex-grow: 1;
+    flex-shrink: 0;
+}
+
 h1 {
     background-color: rgb(250, 250, 248);
     font-style: italic;
@@ -66,12 +72,6 @@ nav a {
 nav a:hover {
     color: rgb(56, 45, 212);
     text-decoration: underline;
-}
-
-main {
-margin-left: 17rem;
-flex-grow: 1;
-flex-shrink: 0;
 }
 
 .aktiivne {
