@@ -1,7 +1,7 @@
 body {
     color: rgb(2, 14, 72);
     font-family: Arial;
-    padding: 1rem 2rem 2rem 2rem;
+    padding: 1rem 1rem 2rem 1rem;
 }
 
 h1 {
@@ -16,6 +16,8 @@ h1 {
 div {
     background-color: rgb(250, 250, 248);
     padding: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
 }

@@ -2,22 +2,21 @@ body {
     font-family: Arial,sans-serif;
     padding: 1rem;
     margin-bottom: 1.25rem;
-    margin: 1rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
 }
 
 
 table {
     flex-shrink: 0;
     flex-grow: 1;
-    border: 5px solid rgb(255, 255, 255);
-    margin: 1rem;
+    border: 5px solid rgb(255, 255, 255); 
 }
 
 div {
     display: flex;
     flex-direction: column;
     gap: 1.6rem;
-    margin: 1rem;
 }
 
 
