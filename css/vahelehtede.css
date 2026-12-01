@@ -27,6 +27,7 @@ audio {
 
 button {
     margin-left: 1rem;
+    margin-bottom: 0.5rem;
     border-radius: 0.15rem;
     border: rgb(2, 14, 72) 1px solid;
     background-color: rgb(253, 253, 251);
