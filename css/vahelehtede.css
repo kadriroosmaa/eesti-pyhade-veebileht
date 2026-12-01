@@ -37,9 +37,7 @@ button:hover {
 }
 
 select {
-    width: 100% ;
-    max-width: 11rem;
-    min-width: 8rem;
+    field-sizing: content;
 }
 
 .video {
