@@ -67,6 +67,7 @@ select {
     padding: 2rem;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
+    overflow-x: auto;
 }
 
 .lugemistekst {
@@ -74,6 +75,7 @@ select {
     padding: 2rem;
     border-radius: 0.625rem;
     margin-bottom: 1rem;
+    overflow-x: auto;
 }
 
 .sonavara {
@@ -93,6 +95,7 @@ select {
     background-color: rgba(235, 221, 176, 0.25);
     border: 0.0625rem solid rgba(2, 14, 72, 0.5);
     font-weight: bold;
+    overflow-x: auto;
 }
 
 .lynkharjutus {
@@ -112,7 +115,7 @@ select {
 }
 
 .valikvastus p {
-font-weight: bold;
+    font-weight: bold;
 }
 
 .pildid {
@@ -126,4 +129,5 @@ font-weight: bold;
     max-width: 20rem;
     width: 30%;
     height: auto;
+    /*float: right;*/
 }
