@@ -10,7 +10,7 @@ main {
     margin-left: clamp(10rem, 18vw, 16rem);
     flex-grow: 1;
     flex-shrink: 0;
-    padding: clamp(1rem, 2vw, 2rem);
+    padding: 0rem clamp(1rem, 2vw, 2rem);
 }
 
 h1 {
@@ -52,7 +52,7 @@ nav {
     position: fixed;
     background-color: rgb(235, 228, 207);
     padding: clamp(0.5rem, 1.5vw, 2rem);
-    padding-top: 3.3rem;
+    padding-top: clamp(2rem, 10vh, 4rem);
     margin:0;
     top: 0;
     bottom: 0;
