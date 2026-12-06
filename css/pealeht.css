@@ -1,12 +1,7 @@
 body {
-    background-color: rgb(2, 14, 72);
     color: rgb(2, 14, 72);
     font-family: Arial;
-    padding: 25px;
-}
-
-div {
-    padding: 1rem;
+    padding: 1rem 1rem 2rem 1rem;
 }
 
 h1 {
@@ -14,53 +9,16 @@ h1 {
     font-style: italic;
     text-align: left;
     padding: 1rem;
-    border-radius: 10px;
-    margin-bottom: 20px;
+    border-radius: 0.625rem;
+    margin-bottom: 1.25rem;
 }
 
-p {
-    text-align: justify;
-}
-
-.sissejuhatus {
+div {
     background-color: rgb(250, 250, 248);
     padding: 1rem;
-    border-radius: 10px;
-    margin-bottom: 20px;
-
-}
-.oppeobjekt {
-    background-color:rgb(250, 250, 248) ;
-    padding: 1rem;
-    border-radius: 10px;
-    margin-bottom: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 0.625rem;
+    margin-bottom: 1.25rem;
 }
 
-footer {
-    background-color: rgb(255, 255, 255);
-    padding: none
-
-}
-
-nav {
-    background-color: rgb(250, 250, 248);
-    padding: 15px;
-    border-radius: 8px;
-    margin-bottom: 30px;
-}
-
-nav a {
-    color: rgb(2, 14, 72);
-    text-decoration: none;
-    margin-right: 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-footer {
-    background-color: rgb(255, 255, 255);
-    padding: none
-}
